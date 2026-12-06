@@ -4,8 +4,8 @@ This is a MATLAB project, so a Python-style `requirements.txt` would be misleadi
 
 ## Required
 
-- **MATLAB** — a reasonably recent release with `arguments`, `deg2rad`, `rad2deg`, and standard plotting support.
-- **Peter Corke Robotics Toolbox for MATLAB** — required by the robot / trajectory demos for functions and models such as:
+- **MATLAB**: a reasonably recent release with `arguments`, `deg2rad`, `rad2deg`, and standard plotting support.
+- **Peter Corke Robotics Toolbox for MATLAB**: required by the robot / trajectory demos for functions and models such as:
   - `mdl_puma560`
   - `mstraj`
   - `transl`
@@ -16,7 +16,7 @@ Install and initialize the toolbox according to its official documentation befor
 
 ## Optional
 
-- **MATLAB Robotics System Toolbox** — only used opportunistically by `examples/demo_rotation_conversion.m` to cross-check a result with `rotm2eul` when that function is available. It is not required for the core conversion functions.
+- **MATLAB Robotics System Toolbox**: only used opportunistically by `examples/demo_rotation_conversion.m` to cross-check a result with `rotm2eul` when that function is available. It is not required for the core conversion functions.
 
 ## What can run without Peter Corke's toolbox?
 

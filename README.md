@@ -75,7 +75,6 @@ The following screenshots are preserved from the original report as historical e
 ├── docs/
 │   ├── experiments/          # Clean summaries of the coursework experiments
 │   └── images/               # Selected original simulation screenshots
-├── private-original-reports/ # Local-only archive; ignored by Git
 ├── REQUIREMENTS.md
 └── setup_project.m
 ```

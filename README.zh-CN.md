@@ -75,7 +75,6 @@
 ├── docs/
 │   ├── experiments/          # 对原实验内容的公开整理
 │   └── images/               # 精选原始仿真截图
-├── private-original-reports/ # 私人原始报告归档；Git 默认忽略
 ├── REQUIREMENTS.md
 └── setup_project.m
 ```
