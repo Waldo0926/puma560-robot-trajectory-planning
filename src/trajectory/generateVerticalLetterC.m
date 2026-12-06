@@ -10,5 +10,5 @@ function path = generateVerticalLetterC(radius, pointCount)
 
     validateattributes(pointCount, {'numeric'}, {'scalar', 'integer', '>=', 3});
     theta = linspace(pi / 4, 7 * pi / 4, pointCount)';
-    path = radius * [zeros(pointCount, 1), sin(theta), cos(theta)];
+    path = radius * [zeros(pointCount, 1), cos(theta), sin(theta)];
 end
